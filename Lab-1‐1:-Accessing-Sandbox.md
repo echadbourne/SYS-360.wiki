@@ -1,1 +1,1 @@
-[]
+AWS Sandbox is an AWS Lab
