@@ -25,4 +25,5 @@ In the instances console, select your instance and copy the public ip address
 
 <img width="1023" height="603" alt="image" src="https://github.com/user-attachments/assets/aef0c46b-001a-4ea7-9ec1-b9e4e946a382" />
 
-In Powershell, navigate to where the file is located, and run `ssh -i [filename].pem ec2-user@[public-ip-address]
+In Powershell, navigate to where the file is located, and run `ssh -i [filename].pem ec2-user@[public-ip-address]`
+
