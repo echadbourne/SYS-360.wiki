@@ -23,6 +23,7 @@ Make a note of the name of your keypair and security group id
 
 Find the AMI name of the image you want to launch
 - Ubuntu Server 24.04 - ami-0b6c6ebed2801a5cb
+- Windows Server 2025 - ami-06b5375e3af24939c
 
 Launch an instance:
 ```
