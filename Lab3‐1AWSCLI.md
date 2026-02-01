@@ -18,3 +18,9 @@ aws ec2 run-instances --image-id ami-0b6c6ebed2801a5cb --count 1 --instance-type
 Once the instance is live, run `aws ec2 describe-instances` and note down the "PublicDnsName:"
 
 <img width="871" height="611" alt="image" src="https://github.com/user-attachments/assets/84a6c422-8f95-41d7-b81d-c488fac5e706" />
+
+Connect via ssh: `ssh -i [keyname] ubuntu@[publicdns]`
+
+## Terminating an instance
+
+Note the instance id: i-065061ac1232050a5
