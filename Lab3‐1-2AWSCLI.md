@@ -43,3 +43,11 @@ Connect via ssh: `ssh -i [keyname] ubuntu@[publicdns]`
 ## Terminating an instance
 
 Note the instance id: i-065061ac1232050a5
+
+# Describe Instances:
+```
+aws ec2 describe-instances --filters Name=instance-state-name,Values=running --query "Reservations[*].Instances[*].{name: Tags[?Key=='Name'].Value, instance_id: InstanceId}"
+```
+- Shows the name and ID of running instances
+
+<img width="940" height="315" alt="image" src="https://github.com/user-attachments/assets/df92782c-6d64-41ce-8a7f-45d03bb59914" />
