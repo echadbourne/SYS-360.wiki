@@ -51,3 +51,13 @@ aws ec2 describe-instances --filters Name=instance-state-name,Values=running --q
 - Shows the name and ID of running instances
 
 <img width="940" height="315" alt="image" src="https://github.com/user-attachments/assets/df92782c-6d64-41ce-8a7f-45d03bb59914" />
+
+```
+aws ec2 describe-instances --filters Name=instance-state-name,Values=running --query "Reservations[*].Instances[*].{name: Tags[?Key=='Name'].Value, instance_id: InstanceId, public_ip_address: PublicIpAddress}"
+```
+- Adds in the public ip address of the instance
+
+```
+aws ec2 describe-instances --filters Name=platform,Values=windows --query "Reservations[*].Instances[*].{name: Tags[?Key=='Name'].Value, instance_id: InstanceId}"
+```
+- Only shows information for Windows instances
